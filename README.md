@@ -17,7 +17,7 @@
 
 ## Instrukcja uruchomienia
 1. Nadaj uprawnienia do plikow:
-   chmod +x deploy.sh cleanup.sh z4_1_webservice
+   chmod +x deploy.sh z4_1_webservice
 
 2. Uruchom skrypt:
    ./deploy.sh
